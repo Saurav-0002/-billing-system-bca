@@ -111,4 +111,3 @@ pip install mysqlclient
 
 ---
 
-Built with ❤️ for Shoolini Online BCA Final Project
